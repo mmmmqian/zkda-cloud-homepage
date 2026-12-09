@@ -1,5 +1,9 @@
 # 页面排版与响应变化
 
+- 2026-12-08 Type B 补充：CAPABILITIES取消独立全宽Label容器，标签与h2收进summary内的同一header；左侧仍以标题组/底部基础保障两项进行上下布局。舞台顶边保留1px分割线，右侧卡片从舞台顶边开始。Mobile沿用既有单列重排；低高度测量包含标题组而非仅h2，Scroll Progress不改。
+
+- 2026-12-08（project092）：按用户指定会话的最新版式收敛建议，AI Stack、ADVANTAGES、SOLUTIONS 保留现有横向索引栅格并取消固定标题高度；Solutions heading→card spacer归零，竖线和40/32px视觉层补偿保留；CAPABILITIES独立Label区取消200px最小高度、改为上下20px内容行。卡片轨道、sticky锚点、Mosaic和Footer均未改。用户明确「Footer不改」，不执行引用建议中的Footer上半区收紧。源级比较通过，实际截图与滚动QA待完成。
+
 - Status: locked
 - Updated in stage: layout
 - User approval: approved by `next:visual` on 2026-08-24; checkpoint `36db15e`

@@ -1,5 +1,7 @@
 # 全站颜色、字体与间距
 
+- 2026-12-08 首页版式精修（project092）：AI Stack / CAPABILITIES / ADVANTAGES / SOLUTIONS 共享主标题字号 `clamp(38px,4.12vw,72px)`、行高1.16；1651px时约68.02px。标题区由真实内容及统一上下padding撑高；桌面Major Section Gap改为80–120px、平板64–80px、手机48–64px。Hero与Footer不消费本轮新增标题padding参数，也不修改其既有Typography。此条优先于下方历史80px章节标题基线；实际Responsive画面待浏览器验收。
+
 - Status: in-review
 - Updated in stage: visual
 - User approval: selected B + C combination on 2026-08-24

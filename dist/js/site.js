@@ -140,7 +140,7 @@
       capabilityCollapsedHeight = collapsedHeight;
       const summary = capabilities.querySelector(".platform-capabilities__summary");
       const summaryStyle = summary ? window.getComputedStyle(summary) : null;
-      const summaryHeading = summary?.querySelector("h2");
+      const summaryHeading = summary?.querySelector(".platform-capabilities__heading") || summary?.querySelector("h2");
       const summaryList = summary?.querySelector("ul");
       const leftRequiredHeight = summaryStyle
         ? number(summaryStyle.paddingTop)
@@ -482,7 +482,7 @@
   // its fixed-seed canvas frontier, so it can stop at any tile state and
   // retrace exactly when scrolling upward.
   const mosaicTransition = document.querySelector("[data-mosaic-transition]");
-  if (mosaicTransition) {
+  if (mosaicTransition && !mosaicTransition.closest("[hidden]")) {
     const mosaicCanvas = mosaicTransition.querySelector(".mosaic-transition__canvas");
     const mosaicHost = mosaicTransition.closest(".home-final-cta");
     const mosaicHeader = document.querySelector("[data-site-header]");

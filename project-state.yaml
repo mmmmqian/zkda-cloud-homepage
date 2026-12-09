@@ -1,4 +1,16 @@
 schema_version: 2
+homepage_layout_refinement_project092:
+  capabilities_type_b: label-and-title-group-inside-summary-with-group-minimum-height-measurement
+  capabilities_type_b_qa: source-protection-and-sync-passed-runtime-pending
+  date: 2026-12-08
+  status: implemented-static-verified-awaiting-browser-qa
+  reference: conversation-6b17ac66-56b4-83e8-ad16-c0f0fd60b1c0-latest-layout-refinement
+  scope: four-major-heading-layouts-and-static-section-spacing-only
+  protected: hero-footer-card-geometry-motion-js-mosaic-and-section-order
+  typography: clamp-38px-4.12vw-72px-line-height-1.16
+  changes: content-driven-heading-height-major-gap-80-to-120px-and-zero-solutions-heading-spacer
+  evidence: ../project092/outputs/QA.md
+  deployed: false
 project:
   id: zkdacloud-official-site
   name: 中科达云官网
